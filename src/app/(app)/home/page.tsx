@@ -59,38 +59,6 @@ export default function HomePage() {
 
       <main className="flex flex-col gap-8">
         <HeroCarousel />
-        <section className="space-y-4">
-          <h2 className="px-4 text-xl font-bold">Trending Now</h2>
-          <div className="flex space-x-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
-            {trendingNow.map((item) => (
-              <div key={item.id} className="w-32 flex-shrink-0 md:w-36">
-                <MovieCard item={item} aspectRatio="portrait" cardClassName="bg-card p-2" />
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="space-y-4">
-          <h2 className="px-4 text-xl font-bold">Popular Movies</h2>
-          <div className="flex space-x-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
-            {popularMovies.map((item) => (
-              <div key={item.id} className="w-32 flex-shrink-0 md:w-36">
-                <MovieCard item={item} aspectRatio="portrait" cardClassName="bg-accent p-2" />
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="space-y-4">
-          <h2 className="px-4 text-xl font-bold">Top TV Shows</h2>
-          <div className="flex space-x-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
-            {topTvShows.map((item) => (
-              <div key={item.id} className="w-32 flex-shrink-0 md:w-36">
-                <MovieCard item={item} aspectRatio="portrait" cardClassName="bg-card p-2" />
-              </div>
-            ))}
-          </div>
-        </section>
       </main>
     </div>
   );
