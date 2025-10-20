@@ -1,4 +1,5 @@
 import { MovieCard } from '@/components/movie-card';
+import MovieCarousel from '@/components/movie-carousel';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { allContent, popularMovies, topTvShows, trendingNow } from '@/lib/data';
@@ -59,6 +60,9 @@ export default function HomePage() {
 
       <main className="flex flex-col gap-8">
         <HeroCarousel />
+        <MovieCarousel title="Trending Now" items={trendingNow} />
+        <MovieCarousel title="Popular Movies" items={popularMovies} />
+        <MovieCarousel title="Top TV Shows" items={topTvShows} />
       </main>
     </div>
   );
