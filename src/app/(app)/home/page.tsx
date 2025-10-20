@@ -42,7 +42,7 @@ export default function HomePage() {
     <div className="flex flex-col gap-8 pb-8">
       <header className="px-4 pt-6 flex flex-col gap-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-2xl font-bold text-primary">hi-fi CineStream</h1>
+          <h1 className="text-2xl font-bold text-primary">CineStream</h1>
           <Button variant="ghost" size="icon">
             <Heart className="h-6 w-6" />
           </Button>
