@@ -1,6 +1,5 @@
 'use client';
 
-import { useUser } from '@/firebase/auth/use-user';
 import { cn } from '@/lib/utils';
 import { Home, Search, Bookmark, User as UserIcon } from 'lucide-react';
 import Link from 'next/link';
@@ -15,11 +14,6 @@ const navItems = [
 
 export default function BottomNav() {
   const pathname = usePathname();
-  const { user } = useUser();
-
-  if (!user) {
-    return null;
-  }
 
   return (
     <nav className="sticky bottom-0 left-0 right-0 border-t bg-background/80 backdrop-blur-lg">

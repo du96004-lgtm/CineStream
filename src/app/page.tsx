@@ -7,8 +7,8 @@ export default function WelcomePage() {
   const welcomeImage = placeholderImages.find((img) => img.id === 'welcome-illustration');
 
   return (
-    <div className="flex h-full flex-col">
-      <div className="flex-1 flex items-center justify-center p-8">
+    <div className="flex h-full flex-col items-center justify-center p-8 text-center">
+      <div className="flex-1 flex items-center justify-center">
         {welcomeImage && (
           <Image
             src={welcomeImage.imageUrl}
@@ -25,12 +25,9 @@ export default function WelcomePage() {
         <p className="mt-2 text-muted-foreground">
           Stream your favorite movies and shows anytime, anywhere.
         </p>
-        <div className="mt-8 flex flex-col gap-4">
+        <div className="mt-8">
           <Button asChild size="lg" className="w-full text-lg h-12">
-            <Link href="/login">Sign In</Link>
-          </Button>
-          <Button asChild variant="secondary" size="lg" className="w-full text-lg h-12">
-            <Link href="/signup">Create Account</Link>
+            <Link href="/home">Browse Content</Link>
           </Button>
         </div>
       </div>
