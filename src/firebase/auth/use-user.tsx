@@ -21,24 +21,30 @@ export function useUser() {
     const unsubscribe = auth.onAuthStateChanged((user) => {
       setUser(user);
       setLoading(false);
-      
-      const isPublicPath = ['/login', '/signup', '/'].includes(pathname);
-
-      if (user) {
-        // If user is logged in and on a public path, redirect to home
-        if (isPublicPath) {
-          router.push('/home');
-        }
-      } else {
-        // If user is not logged in and not on a public path, redirect to login
-        if (!isPublicPath) {
-          router.push('/login');
-        }
-      }
     });
 
     return () => unsubscribe();
-  }, [auth, router, pathname]);
+  }, [auth]);
+
+  useEffect(() => {
+    if (loading) {
+      return;
+    }
+    
+    const isPublicPath = ['/login', '/signup', '/'].includes(pathname);
+
+    if (user) {
+      // If user is logged in and on a public path, redirect to home
+      if (isPublicPath) {
+        router.push('/home');
+      }
+    } else {
+      // If user is not logged in and not on a public path, redirect to login
+      if (!isPublicPath) {
+        router.push('/login');
+      }
+    }
+  }, [user, loading, router, pathname]);
 
   return { user, loading };
 }
