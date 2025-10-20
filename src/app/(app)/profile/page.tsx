@@ -1,11 +1,15 @@
+'use client';
+
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import { Switch } from '@/components/ui/switch';
+import { useAuth } from '@/firebase';
 import { userProfile } from '@/lib/data';
 import { placeholderImages } from '@/lib/placeholder-images';
 import { ChevronRight, Bell, Lock, Globe, HelpCircle, Info } from 'lucide-react';
+import { useRouter } from 'next/navigation';
 
 const ProfileItem = ({
   icon: Icon,
@@ -33,6 +37,15 @@ const ProfileItem = ({
 
 export default function ProfilePage() {
   const avatar = placeholderImages.find((img) => img.id === userProfile.avatarId);
+  const auth = useAuth();
+  const router = useRouter();
+
+  const handleSignOut = async () => {
+    if (auth) {
+      await auth.signOut();
+      router.push('/login');
+    }
+  };
 
   return (
     <div className="flex flex-col">
@@ -79,7 +92,7 @@ export default function ProfilePage() {
           </section>
         </div>
 
-        <Button variant="outline" className="w-full mt-8">
+        <Button variant="outline" className="w-full mt-8" onClick={handleSignOut}>
           Sign Out
         </Button>
       </div>

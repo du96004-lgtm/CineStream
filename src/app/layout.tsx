@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
+import { FirebaseClientProvider } from '@/firebase/client-provider';
 
 export const metadata: Metadata = {
   title: 'CineStream',
@@ -23,9 +24,11 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body antialiased">
-        <main className="relative mx-auto flex h-dvh max-w-sm flex-col overflow-hidden bg-background shadow-2xl">
-          {children}
-        </main>
+        <FirebaseClientProvider>
+          <main className="relative mx-auto flex h-dvh max-w-sm flex-col overflow-hidden bg-background shadow-2xl">
+            {children}
+          </main>
+        </FirebaseClientProvider>
         <Toaster />
       </body>
     </html>

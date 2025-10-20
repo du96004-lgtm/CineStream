@@ -27,10 +27,10 @@ export default function WelcomePage() {
         </p>
         <div className="mt-8 flex flex-col gap-4">
           <Button asChild size="lg" className="w-full text-lg h-12">
-            <Link href="/home">Sign In</Link>
+            <Link href="/login">Sign In</Link>
           </Button>
           <Button asChild variant="secondary" size="lg" className="w-full text-lg h-12">
-            <Link href="/home">Create Account</Link>
+            <Link href="/signup">Create Account</Link>
           </Button>
         </div>
       </div>
