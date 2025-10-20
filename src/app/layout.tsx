@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'aha',
+  title: 'hi-fi',
   description: 'Stream your favorite movies and shows anytime, anywhere.',
 };
 
