@@ -9,12 +9,12 @@ interface MovieCarouselProps {
 export default function MovieCarousel({ title, items }: MovieCarouselProps) {
   return (
     <section className="space-y-4">
-      <h2 className="px-4 text-2xl font-bold font-headline">{title}</h2>
+      <h2 className="px-4 text-xl font-bold">{title}</h2>
       <div className="relative">
         <div className="flex space-x-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
           {items.map((item) => (
-            <div key={item.id} className="w-36 flex-shrink-0 md:w-40">
-              <MovieCard item={item} />
+            <div key={item.id} className="w-32 flex-shrink-0 md:w-36">
+              <MovieCard item={item} cardClassName='bg-card p-2' />
             </div>
           ))}
         </div>
