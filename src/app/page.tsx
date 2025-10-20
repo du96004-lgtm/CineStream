@@ -21,7 +21,7 @@ export default function WelcomePage() {
         )}
       </div>
       <div className="px-8 pb-12 text-center">
-        <h1 className="text-4xl font-bold font-headline">Welcome to CineStream</h1>
+        <h1 className="text-4xl font-bold font-headline">Welcome to hi-fi CineStream</h1>
         <p className="mt-2 text-muted-foreground">
           Stream your favorite movies and shows anytime, anywhere.
         </p>
