@@ -1,3 +1,196 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "welcome-illustration",
+      "description": "Illustration of a person watching content on a phone",
+      "imageUrl": "https://images.unsplash.com/photo-1695973056909-67189edc1c9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaG9uZSUyMG1vY2t1cHxlbnwwfHx8fDE3NjA5MTI1NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone mockup"
+    },
+    {
+      "id": "profile-avatar",
+      "description": "Avatar for user profile",
+      "imageUrl": "https://images.unsplash.com/photo-1715615718528-ea7429aacc46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9maWxlJTIwYXZhdGFyfGVufDB8fHx8MTc2MDk1MzAxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile avatar"
+    },
+    {
+      "id": "poster-last-stand",
+      "description": "Movie poster for The Last Stand",
+      "imageUrl": "https://images.unsplash.com/photo-1741243413186-b132bab9bae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3ZpZSUyMHBvc3RlciUyMGFjdGlvbnxlbnwwfHx8fDE3NjA5NTM4NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster action"
+    },
+    {
+      "id": "poster-family-man",
+      "description": "Show poster for The Family Man",
+      "imageUrl": "https://images.unsplash.com/photo-1566331312619-5642b93028e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG93JTIwcG9zdGVyJTIwdGhyaWxsZXJ8ZW58MHx8fHwxNzYwOTUzODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster thriller"
+    },
+    {
+      "id": "poster-rana-naidu",
+      "description": "Show poster for Rana Naidu",
+      "imageUrl": "https://images.unsplash.com/photo-1590978935631-65884b20570c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG93JTIwcG9zdGVyJTIwY3JpbWV8ZW58MHx8fHwxNzYwOTUzODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster crime"
+    },
+    {
+      "id": "poster-dhootha",
+      "description": "Show poster for Dhootha",
+      "imageUrl": "https://images.unsplash.com/photo-1710988486821-9af47f60d62b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG93JTIwcG9zdGVyJTIwaG9ycm9yfGVufDB8fHx8MTc2MDk1Mzg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster horror"
+    },
+    {
+      "id": "poster-hanuman",
+      "description": "Show poster for The Legend of Hanuman",
+      "imageUrl": "https://images.unsplash.com/photo-1739701259004-0876734d4997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaG93JTIwcG9zdGVyJTIwYW5pbWF0aW9ufGVufDB8fHx8MTc2MDk1Mzg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster animation"
+    },
+    {
+      "id": "poster-farzi",
+      "description": "Show poster for Farzi",
+      "imageUrl": "https://images.unsplash.com/photo-1682632618859-47904338bea1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG93JTIwcG9zdGVyJTIwY29tZWR5fGVufDB8fHx8MTc2MDk1Mzg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster comedy"
+    },
+    {
+      "id": "poster-guns-gulaabs",
+      "description": "Show poster for Guns & Gulaabs",
+      "imageUrl": "https://images.unsplash.com/photo-1604367285796-7e6daa10d7a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaG93JTIwcG9zdGVyJTIwcmV0cm98ZW58MHx8fHwxNzYwOTUzODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster retro"
+    },
+    {
+      "id": "poster-trending-1",
+      "description": "Trending poster 1",
+      "imageUrl": "https://images.unsplash.com/photo-1675922959743-1a8a2c4b49f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3ZpZSUyMHBvc3RlciUyMHNjaS1maXxlbnwwfHx8fDE3NjA4Njc1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster sci-fi"
+    },
+    {
+      "id": "poster-trending-2",
+      "description": "Trending poster 2",
+      "imageUrl": "https://images.unsplash.com/photo-1541938434-311f13db9500?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3ZpZSUyMHBvc3RlciUyMGFkdmVudHVyZXxlbnwwfHx8fDE3NjA4Njc1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster adventure"
+    },
+    {
+      "id": "poster-trending-3",
+      "description": "Trending poster 3",
+      "imageUrl": "https://images.unsplash.com/photo-1745564371387-7707cc41e958?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3ZpZSUyMHBvc3RlciUyMGZhbnRhc3l8ZW58MHx8fHwxNzYwODY3NTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster fantasy"
+    },
+    {
+      "id": "poster-trending-4",
+      "description": "Trending poster 4",
+      "imageUrl": "https://images.unsplash.com/photo-1630853480548-d1b4a1ecd193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3ZpZSUyMHBvc3RlciUyMGRyYW1hfGVufDB8fHx8MTc2MDk1Mzg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster drama"
+    },
+    {
+      "id": "poster-popular-1",
+      "description": "Popular movie poster 1",
+      "imageUrl": "https://images.unsplash.com/photo-1734943451393-0f922a7ea5a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3ZpZSUyMHBvc3RlciUyMHJvbWFudGljfGVufDB8fHx8MTc2MDk1Mzg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster romantic"
+    },
+    {
+      "id": "poster-popular-2",
+      "description": "Popular movie poster 2",
+      "imageUrl": "https://images.unsplash.com/photo-1573917308539-f1ba0c83ae4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3ZpZSUyMHBvc3RlciUyMGNvbWVkeXxlbnwwfHx8fDE3NjA4Njc1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster comedy"
+    },
+    {
+      "id": "poster-popular-3",
+      "description": "Popular movie poster 3",
+      "imageUrl": "https://images.unsplash.com/photo-1573484558319-236aa4e87f3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3ZpZSUyMHBvc3RlciUyMGhpc3RvcmljYWx8ZW58MHx8fHwxNzYwOTUzODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster historical"
+    },
+    {
+      "id": "poster-popular-4",
+      "description": "Popular movie poster 4",
+      "imageUrl": "https://images.unsplash.com/photo-1530586017912-136184c7e387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3ZpZSUyMHBvc3RlciUyMG15c3Rlcnl8ZW58MHx8fHwxNzYwOTUzODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster mystery"
+    },
+    {
+      "id": "poster-show-1",
+      "description": "TV show poster 1",
+      "imageUrl": "https://picsum.photos/seed/401/400/600",
+      "imageHint": "show poster sitcom"
+    },
+    {
+      "id": "poster-show-2",
+      "description": "TV show poster 2",
+      "imageUrl": "https://images.unsplash.com/photo-1737785139572-0418dd8016a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaG93JTIwcG9zdGVyJTIwZG9jdW1lbnRhcnl8ZW58MHx8fHwxNzYwOTUzODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster documentary"
+    },
+    {
+      "id": "poster-show-3",
+      "description": "TV show poster 3",
+      "imageUrl": "https://picsum.photos/seed/403/400/600",
+      "imageHint": "show poster reality"
+    },
+    {
+      "id": "poster-show-4",
+      "description": "TV show poster 4",
+      "imageUrl": "https://images.unsplash.com/photo-1746692166359-2ef27932acbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaG93JTIwcG9zdGVyJTIwbGVnYWwlMjBkcmFtYXxlbnwwfHx8fDE3NjA5NTM4NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "show poster legal drama"
+    },
+    {
+      "id": "cast-1",
+      "description": "Cast member 1",
+      "imageUrl": "https://images.unsplash.com/photo-1633003678805-027e71c3e21c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhY3RvciUyMGhlYWRzaG90fGVufDB8fHx8MTc2MDg4MTIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actor headshot"
+    },
+    {
+      "id": "cast-2",
+      "description": "Cast member 2",
+      "imageUrl": "https://images.unsplash.com/photo-1706824261799-55343861e08e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhY3RyZXNzJTIwaGVhZHNob3R8ZW58MHx8fHwxNzYwOTUzODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actress headshot"
+    },
+    {
+      "id": "cast-3",
+      "description": "Cast member 3",
+      "imageUrl": "https://images.unsplash.com/photo-1735596575427-85adbc65cb3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhY3RvciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MDk1Mzg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actor portrait"
+    },
+    {
+      "id": "cast-4",
+      "description": "Cast member 4",
+      "imageUrl": "https://images.unsplash.com/photo-1711581775688-f89706f1cfd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhY3RyZXNzJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYwOTUzODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actress portrait"
+    },
+    {
+      "id": "cast-5",
+      "description": "Cast member 5",
+      "imageUrl": "https://images.unsplash.com/photo-1572533416314-9fa71515b52a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWN0b3IlMjBmYWNlfGVufDB8fHx8MTc2MDk1Mzg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actor face"
+    },
+    {
+      "id": "category-latest",
+      "description": "Latest Releases category",
+      "imageUrl": "https://images.unsplash.com/photo-1679228168737-5e8144ca2bfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGNpbmVtYXxlbnwwfHx8fDE3NjA4MzM5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract cinema"
+    },
+    {
+      "id": "category-popular",
+      "description": "Popular Movies category",
+      "imageUrl": "https://images.unsplash.com/photo-1722833652512-5c12eae88eb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjcm93ZCUyMGNoZWVyaW5nfGVufDB8fHx8MTc2MDk1Mzg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crowd cheering"
+    },
+    {
+      "id": "category-trending",
+      "description": "Trending Shows category",
+      "imageUrl": "https://images.unsplash.com/photo-1635236198091-33d5aa8466cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmFwaCUyMHVwd2FyZHN8ZW58MHx8fHwxNzYwOTUzODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graph upwards"
+    },
+    {
+      "id": "category-kids",
+      "description": "Kids & Family category",
+      "imageUrl": "https://images.unsplash.com/photo-1544019860-78e7c6e3a2e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXJ0b29uJTIwZHJhd2luZ3xlbnwwfHx8fDE3NjA5NTM4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon drawing"
+    },
+    {
+      "id": "category-regional",
+      "description": "Regional Hits category",
+      "imageUrl": "https://images.unsplash.com/photo-1650820597435-c1d6d6cbbcfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmFkaXRpb25hbCUyMGFydHxlbnwwfHx8fDE3NjA5NTM4NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traditional art"
+    },
+    {
+      "id": "category-acclaimed",
+      "description": "Critically Acclaimed category",
+      "imageUrl": "https://images.unsplash.com/photo-1656978766399-1e117a291918?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cm9waHklMjBhd2FyZHxlbnwwfHx8fDE3NjA5MjE4NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trophy award"
+    }
+  ]
 }
