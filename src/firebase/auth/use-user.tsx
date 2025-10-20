@@ -21,11 +21,19 @@ export function useUser() {
     const unsubscribe = auth.onAuthStateChanged((user) => {
       setUser(user);
       setLoading(false);
-      if (!user && !['/login', '/signup', '/'].includes(pathname)) {
-        router.push('/login');
-      }
-      if (user && ['/login', '/signup', '/'].includes(pathname)) {
-        router.push('/home');
+      
+      const isPublicPath = ['/login', '/signup', '/'].includes(pathname);
+
+      if (user) {
+        // If user is logged in and on a public path, redirect to home
+        if (isPublicPath) {
+          router.push('/home');
+        }
+      } else {
+        // If user is not logged in and not on a public path, redirect to login
+        if (!isPublicPath) {
+          router.push('/login');
+        }
       }
     });
 
