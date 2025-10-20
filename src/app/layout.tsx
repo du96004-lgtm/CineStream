@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import BottomNav from '@/components/bottom-nav';
 
 export const metadata: Metadata = {
   title: 'CineStream',
@@ -25,8 +24,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased">
         <main className="relative mx-auto flex h-dvh max-w-sm flex-col overflow-hidden bg-background shadow-2xl">
-          <div className="flex-1 overflow-y-auto">{children}</div>
-          <BottomNav />
+          {children}
         </main>
         <Toaster />
       </body>
