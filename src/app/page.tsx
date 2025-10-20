@@ -1,36 +1,69 @@
+import { MovieCard } from '@/components/movie-card';
+import MovieCarousel from '@/components/movie-carousel';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { allContent, popularMovies, topTvShows, trendingNow } from '@/lib/data';
 import { placeholderImages } from '@/lib/placeholder-images';
+import { Heart, Search } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export default function WelcomePage() {
-  const welcomeImage = placeholderImages.find((img) => img.id === 'welcome-illustration');
-
+function HeroCarousel() {
+  const heroContent = allContent.slice(0, 3);
   return (
-    <div className="flex h-full flex-col items-center justify-center p-8 text-center">
-      <div className="flex-1 flex items-center justify-center">
-        {welcomeImage && (
-          <Image
-            src={welcomeImage.imageUrl}
-            alt={welcomeImage.description}
-            width={400}
-            height={400}
-            data-ai-hint={welcomeImage.imageHint}
-            className="max-w-full h-auto rounded-lg"
-          />
-        )}
-      </div>
-      <div className="px-8 pb-12 text-center">
-        <h1 className="text-4xl font-bold font-headline">Welcome to CineStream</h1>
-        <p className="mt-2 text-muted-foreground">
-          Stream your favorite movies and shows anytime, anywhere.
-        </p>
-        <div className="mt-8">
-          <Button asChild size="lg" className="w-full text-lg h-12">
-            <Link href="/home">Browse Content</Link>
+    <div className="flex space-x-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
+      {heroContent.map((item) => {
+        const poster = placeholderImages.find((img) => img.id === item.posterId);
+        return (
+          <Link href={`/movie/${item.id}`} key={item.id} className="relative w-72 h-40 flex-shrink-0 rounded-lg overflow-hidden">
+            {poster && (
+              <Image
+                src={poster.imageUrl}
+                alt={item.title}
+                fill
+                className="object-cover"
+                data-ai-hint={poster.imageHint}
+              />
+            )}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-4">
+              <h3 className="font-bold text-lg">{item.title}</h3>
+              <p className="text-sm text-muted-foreground">{item.genre}</p>
+            </div>
+          </Link>
+        );
+      })}
+    </div>
+  );
+}
+
+
+export default function HomePage() {
+  return (
+    <div className="flex flex-col gap-8 pb-8">
+      <header className="px-4 pt-6 flex flex-col gap-4">
+        <div className="flex items-center justify-between">
+          <h1 className="text-2xl font-bold text-primary">CineStream</h1>
+          <Button variant="ghost" size="icon">
+            <Heart className="h-6 w-6" />
           </Button>
         </div>
-      </div>
+        <div className="relative">
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+          <Input
+            type="search"
+            placeholder="Search for movies, shows..."
+            className="h-12 w-full rounded-full bg-secondary pl-10 text-base border-0"
+          />
+        </div>
+      </header>
+
+      <main className="flex flex-col gap-8">
+        <HeroCarousel />
+        <MovieCarousel title="Trending Now" items={trendingNow} />
+        <MovieCarousel title="Popular Movies" items={popularMovies} />
+        <MovieCarousel title="Top TV Shows" items={topTvShows} />
+      </main>
     </div>
   );
 }
