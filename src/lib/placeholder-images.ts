@@ -7,4 +7,5 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const placeholderImages: ImagePlaceholder[] = data.placeholderImages;
+// The imported JSON file's content is the array itself when using default import.
+export const placeholderImages: ImagePlaceholder[] = (data as any).placeholderImages;
