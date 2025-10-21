@@ -1,5 +1,6 @@
 import { MovieCard } from '@/components/movie-card';
 import MovieCarousel from '@/components/movie-carousel';
+import SubscriptionPopup from '@/components/subscription-popup';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { allContent, popularMovies, topTvShows, trendingNow } from '@/lib/data';
@@ -41,6 +42,7 @@ function HeroCarousel() {
 export default function HomePage() {
   return (
     <div className="flex flex-col gap-8 pb-8">
+      <SubscriptionPopup />
       <header className="px-4 pt-6 flex flex-col gap-4">
         <div className="flex items-center justify-between">
           <h1 className="text-2xl font-bold text-primary">CineStream</h1>
