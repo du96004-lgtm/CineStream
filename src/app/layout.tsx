@@ -23,7 +23,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body antialiased">
-        <main className="relative mx-auto flex h-dvh max-w-sm flex-col overflow-hidden bg-background shadow-2xl">
+        <main className="relative mx-auto flex h-dvh max-w-sm flex-col bg-background shadow-2xl">
           {children}
         </main>
         <Toaster />
